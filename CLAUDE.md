@@ -2,6 +2,8 @@
 
 Windows 11 app that decouples a file extension's icon from whichever app currently owns the association. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md). User-facing docs: [README.md](README.md) (English) and [LEEME.md](LEEME.md) (Spanish).
 
+Rules shared by all Interlecto projects (branches, debug keystore, deployment, Google Play, visual identity, how to continue from another machine or account) are in the hub's [CLAUDE.md](https://github.com/Interlecto/ilecto/blob/master/CLAUDE.md). Where they differ, this file wins.
+
 ## Stack
 - C# / .NET 8 (`net8.0-windows`), WPF with MVVM (CommunityToolkit.Mvvm, referenced on `develop/mvp`; not yet on `master`)
 - xUnit tests, coverlet for coverage
